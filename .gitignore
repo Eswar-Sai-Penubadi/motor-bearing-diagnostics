@@ -7,3 +7,8 @@ data/examples/
 *.rar
 *.joblib
 *.mat
+.pytest_cache/
+.ruff_cache/
+.coverage
+.streamlit/secrets.toml
+.env

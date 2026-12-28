@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="354" viewBox="0 0 1000 354" role="img" aria-labelledby="title">
+<title id="title">XGBoost and envelope-assisted predictions on the same 240 test recordings</title>
+<rect width="1000" height="354" rx="16" fill="#f2f6fa"/>
+<g font-family="Arial, sans-serif" fill="#142e46">
+<text x="30" y="40" font-size="22" font-weight="bold">Which faults changed classification?</text>
+<text x="30" y="66" font-size="16" fill="#48647b">Rows show the true condition. Columns show the prediction.</text>
+<rect x="710" y="30" width="15" height="15" rx="3" fill="#007668"/><text x="733" y="44" font-size="17">Correct</text>
+<rect x="828" y="30" width="15" height="15" rx="3" fill="#f6c9b9"/><text x="851" y="44" font-size="17">Incorrect</text>
+<path d="M500 95V326" stroke="#c6d5e1"/>
+<text x="30" y="114" font-weight="bold" font-size="21">XGBoost</text><text x="466" y="114" font-size="19" fill="#007668" font-weight="bold" text-anchor="end">68.75%</text>
+<text x="196" y="151" text-anchor="middle" font-size="16">Healthy</text>
+<text x="305" y="151" text-anchor="middle" font-size="16">Inner race</text>
+<text x="414" y="151" text-anchor="middle" font-size="16">Outer race</text>
+<text x="30" y="195" font-size="17">Healthy</text>
+<rect x="144" y="164" width="104" height="50" rx="6" fill="#007668"/><text x="196" y="197" fill="#fff" text-anchor="middle" font-size="22" font-weight="bold">80</text>
+<rect x="253" y="164" width="104" height="50" rx="6" fill="#e1eaf1"/><text x="305" y="197" fill="#567088" text-anchor="middle" font-size="22" font-weight="bold">0</text>
+<rect x="362" y="164" width="104" height="50" rx="6" fill="#e1eaf1"/><text x="414" y="197" fill="#567088" text-anchor="middle" font-size="22" font-weight="bold">0</text>
+<text x="30" y="250" font-size="17">Inner race</text>
+<rect x="144" y="219" width="104" height="50" rx="6" fill="#f6c9b9"/><text x="196" y="252" fill="#7d2c15" text-anchor="middle" font-size="22" font-weight="bold">20</text>
+<rect x="253" y="219" width="104" height="50" rx="6" fill="#007668"/><text x="305" y="252" fill="#fff" text-anchor="middle" font-size="22" font-weight="bold">60</text>
+<rect x="362" y="219" width="104" height="50" rx="6" fill="#e1eaf1"/><text x="414" y="252" fill="#567088" text-anchor="middle" font-size="22" font-weight="bold">0</text>
+<text x="30" y="305" font-size="17">Outer race</text>
+<rect x="144" y="274" width="104" height="50" rx="6" fill="#f6c9b9"/><text x="196" y="307" fill="#7d2c15" text-anchor="middle" font-size="22" font-weight="bold">7</text>
+<rect x="253" y="274" width="104" height="50" rx="6" fill="#f6c9b9"/><text x="305" y="307" fill="#7d2c15" text-anchor="middle" font-size="22" font-weight="bold">48</text>
+<rect x="362" y="274" width="104" height="50" rx="6" fill="#007668"/><text x="414" y="307" fill="#fff" text-anchor="middle" font-size="22" font-weight="bold">25</text>
+<text x="520" y="114" font-weight="bold" font-size="21">XGBoost + envelope</text><text x="956" y="114" font-size="19" fill="#007668" font-weight="bold" text-anchor="end">88.75%</text>
+<text x="686" y="151" text-anchor="middle" font-size="16">Healthy</text>
+<text x="795" y="151" text-anchor="middle" font-size="16">Inner race</text>
+<text x="904" y="151" text-anchor="middle" font-size="16">Outer race</text>
+<text x="520" y="195" font-size="17">Healthy</text>
+<rect x="634" y="164" width="104" height="50" rx="6" fill="#007668"/><text x="686" y="197" fill="#fff" text-anchor="middle" font-size="22" font-weight="bold">80</text>
+<rect x="743" y="164" width="104" height="50" rx="6" fill="#e1eaf1"/><text x="795" y="197" fill="#567088" text-anchor="middle" font-size="22" font-weight="bold">0</text>
+<rect x="852" y="164" width="104" height="50" rx="6" fill="#e1eaf1"/><text x="904" y="197" fill="#567088" text-anchor="middle" font-size="22" font-weight="bold">0</text>
+<text x="520" y="250" font-size="17">Inner race</text>
+<rect x="634" y="219" width="104" height="50" rx="6" fill="#f6c9b9"/><text x="686" y="252" fill="#7d2c15" text-anchor="middle" font-size="22" font-weight="bold">20</text>
+<rect x="743" y="219" width="104" height="50" rx="6" fill="#007668"/><text x="795" y="252" fill="#fff" text-anchor="middle" font-size="22" font-weight="bold">60</text>
+<rect x="852" y="219" width="104" height="50" rx="6" fill="#e1eaf1"/><text x="904" y="252" fill="#567088" text-anchor="middle" font-size="22" font-weight="bold">0</text>
+<text x="520" y="305" font-size="17">Outer race</text>
+<rect x="634" y="274" width="104" height="50" rx="6" fill="#f6c9b9"/><text x="686" y="307" fill="#7d2c15" text-anchor="middle" font-size="22" font-weight="bold">7</text>
+<rect x="743" y="274" width="104" height="50" rx="6" fill="#e1eaf1"/><text x="795" y="307" fill="#567088" text-anchor="middle" font-size="22" font-weight="bold">0</text>
+<rect x="852" y="274" width="104" height="50" rx="6" fill="#007668"/><text x="904" y="307" fill="#fff" text-anchor="middle" font-size="22" font-weight="bold">73</text>
+</g></svg>
