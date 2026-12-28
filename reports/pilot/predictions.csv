@@ -1,0 +1,481 @@
+record,point,bearing,condition,model,predicted,fault_score,action,missed_fault
+N09_M07_F10_K002_1,N09_M07_F10,K002,Healthy,Random Forest,Healthy,0.18500000000000005,Routine monitoring,False
+N09_M07_F10_K002_10,N09_M07_F10,K002,Healthy,Random Forest,Healthy,0.23833333333333329,Routine monitoring,False
+N09_M07_F10_K002_11,N09_M07_F10,K002,Healthy,Random Forest,Healthy,0.245,Routine monitoring,False
+N09_M07_F10_K002_12,N09_M07_F10,K002,Healthy,Random Forest,Healthy,0.16361111111111104,Routine monitoring,False
+N09_M07_F10_K002_13,N09_M07_F10,K002,Healthy,Random Forest,Healthy,0.235,Routine monitoring,False
+N09_M07_F10_K002_14,N09_M07_F10,K002,Healthy,Random Forest,Healthy,0.22166666666666668,Routine monitoring,False
+N09_M07_F10_K002_15,N09_M07_F10,K002,Healthy,Random Forest,Healthy,0.235,Routine monitoring,False
+N09_M07_F10_K002_16,N09_M07_F10,K002,Healthy,Random Forest,Healthy,0.19166666666666665,Routine monitoring,False
+N09_M07_F10_K002_17,N09_M07_F10,K002,Healthy,Random Forest,Healthy,0.2316666666666667,Routine monitoring,False
+N09_M07_F10_K002_18,N09_M07_F10,K002,Healthy,Random Forest,Healthy,0.14500000000000002,Routine monitoring,False
+N09_M07_F10_K002_19,N09_M07_F10,K002,Healthy,Random Forest,Healthy,0.15027777777777773,Routine monitoring,False
+N09_M07_F10_K002_2,N09_M07_F10,K002,Healthy,Random Forest,Healthy,0.21083333333333332,Routine monitoring,False
+N09_M07_F10_K002_20,N09_M07_F10,K002,Healthy,Random Forest,Healthy,0.23833333333333329,Routine monitoring,False
+N09_M07_F10_K002_3,N09_M07_F10,K002,Healthy,Random Forest,Healthy,0.18138888888888893,Routine monitoring,False
+N09_M07_F10_K002_4,N09_M07_F10,K002,Healthy,Random Forest,Healthy,0.17166666666666663,Routine monitoring,False
+N09_M07_F10_K002_5,N09_M07_F10,K002,Healthy,Random Forest,Healthy,0.2283333333333334,Routine monitoring,False
+N09_M07_F10_K002_6,N09_M07_F10,K002,Healthy,Random Forest,Healthy,0.22166666666666668,Routine monitoring,False
+N09_M07_F10_K002_7,N09_M07_F10,K002,Healthy,Random Forest,Healthy,0.235,Routine monitoring,False
+N09_M07_F10_K002_8,N09_M07_F10,K002,Healthy,Random Forest,Healthy,0.245,Routine monitoring,False
+N09_M07_F10_K002_9,N09_M07_F10,K002,Healthy,Random Forest,Healthy,0.21750000000000003,Routine monitoring,False
+N15_M01_F10_K002_1,N15_M01_F10,K002,Healthy,Random Forest,Healthy,0.3172222222222223,Routine monitoring,False
+N15_M01_F10_K002_10,N15_M01_F10,K002,Healthy,Random Forest,Healthy,0.313888888888889,Routine monitoring,False
+N15_M01_F10_K002_11,N15_M01_F10,K002,Healthy,Random Forest,Healthy,0.33444444444444443,Routine monitoring,False
+N15_M01_F10_K002_12,N15_M01_F10,K002,Healthy,Random Forest,Healthy,0.251388888888889,Routine monitoring,False
+N15_M01_F10_K002_13,N15_M01_F10,K002,Healthy,Random Forest,Healthy,0.2913888888888889,Routine monitoring,False
+N15_M01_F10_K002_14,N15_M01_F10,K002,Healthy,Random Forest,Healthy,0.28194444444444444,Routine monitoring,False
+N15_M01_F10_K002_15,N15_M01_F10,K002,Healthy,Random Forest,Healthy,0.2547222222222223,Routine monitoring,False
+N15_M01_F10_K002_16,N15_M01_F10,K002,Healthy,Random Forest,Healthy,0.251388888888889,Routine monitoring,False
+N15_M01_F10_K002_17,N15_M01_F10,K002,Healthy,Random Forest,Healthy,0.251388888888889,Routine monitoring,False
+N15_M01_F10_K002_18,N15_M01_F10,K002,Healthy,Random Forest,Healthy,0.2913888888888889,Routine monitoring,False
+N15_M01_F10_K002_19,N15_M01_F10,K002,Healthy,Random Forest,Healthy,0.2530555555555556,Routine monitoring,False
+N15_M01_F10_K002_2,N15_M01_F10,K002,Healthy,Random Forest,Healthy,0.251388888888889,Routine monitoring,False
+N15_M01_F10_K002_20,N15_M01_F10,K002,Healthy,Random Forest,Healthy,0.29972222222222233,Routine monitoring,False
+N15_M01_F10_K002_3,N15_M01_F10,K002,Healthy,Random Forest,Healthy,0.36555555555555563,Review signal,False
+N15_M01_F10_K002_4,N15_M01_F10,K002,Healthy,Random Forest,Healthy,0.3305555555555556,Routine monitoring,False
+N15_M01_F10_K002_5,N15_M01_F10,K002,Healthy,Random Forest,Healthy,0.2697222222222223,Routine monitoring,False
+N15_M01_F10_K002_6,N15_M01_F10,K002,Healthy,Random Forest,Healthy,0.3405555555555556,Routine monitoring,False
+N15_M01_F10_K002_7,N15_M01_F10,K002,Healthy,Random Forest,Healthy,0.31305555555555564,Routine monitoring,False
+N15_M01_F10_K002_8,N15_M01_F10,K002,Healthy,Random Forest,Healthy,0.2530555555555556,Routine monitoring,False
+N15_M01_F10_K002_9,N15_M01_F10,K002,Healthy,Random Forest,Healthy,0.3338888888888889,Routine monitoring,False
+N15_M07_F04_K002_1,N15_M07_F04,K002,Healthy,Random Forest,Healthy,0.2880555555555556,Routine monitoring,False
+N15_M07_F04_K002_10,N15_M07_F04,K002,Healthy,Random Forest,Healthy,0.2780555555555556,Routine monitoring,False
+N15_M07_F04_K002_11,N15_M07_F04,K002,Healthy,Random Forest,Healthy,0.2519444444444445,Routine monitoring,False
+N15_M07_F04_K002_12,N15_M07_F04,K002,Healthy,Random Forest,Healthy,0.24805555555555558,Routine monitoring,False
+N15_M07_F04_K002_13,N15_M07_F04,K002,Healthy,Random Forest,Healthy,0.2561111111111112,Routine monitoring,False
+N15_M07_F04_K002_14,N15_M07_F04,K002,Healthy,Random Forest,Healthy,0.29472222222222233,Routine monitoring,False
+N15_M07_F04_K002_15,N15_M07_F04,K002,Healthy,Random Forest,Healthy,0.28194444444444444,Routine monitoring,False
+N15_M07_F04_K002_16,N15_M07_F04,K002,Healthy,Random Forest,Healthy,0.28194444444444444,Routine monitoring,False
+N15_M07_F04_K002_17,N15_M07_F04,K002,Healthy,Random Forest,Healthy,0.2530555555555556,Routine monitoring,False
+N15_M07_F04_K002_18,N15_M07_F04,K002,Healthy,Random Forest,Healthy,0.2519444444444445,Routine monitoring,False
+N15_M07_F04_K002_19,N15_M07_F04,K002,Healthy,Random Forest,Healthy,0.32305555555555565,Routine monitoring,False
+N15_M07_F04_K002_2,N15_M07_F04,K002,Healthy,Random Forest,Healthy,0.22277777777777785,Routine monitoring,False
+N15_M07_F04_K002_20,N15_M07_F04,K002,Healthy,Random Forest,Healthy,0.2547222222222223,Routine monitoring,False
+N15_M07_F04_K002_3,N15_M07_F04,K002,Healthy,Random Forest,Healthy,0.2780555555555556,Routine monitoring,False
+N15_M07_F04_K002_4,N15_M07_F04,K002,Healthy,Random Forest,Healthy,0.2780555555555556,Routine monitoring,False
+N15_M07_F04_K002_5,N15_M07_F04,K002,Healthy,Random Forest,Healthy,0.2780555555555556,Routine monitoring,False
+N15_M07_F04_K002_6,N15_M07_F04,K002,Healthy,Random Forest,Healthy,0.27194444444444443,Routine monitoring,False
+N15_M07_F04_K002_7,N15_M07_F04,K002,Healthy,Random Forest,Healthy,0.2797222222222223,Routine monitoring,False
+N15_M07_F04_K002_8,N15_M07_F04,K002,Healthy,Random Forest,Healthy,0.2552777777777778,Routine monitoring,False
+N15_M07_F04_K002_9,N15_M07_F04,K002,Healthy,Random Forest,Healthy,0.28194444444444444,Routine monitoring,False
+N15_M07_F10_K002_1,N15_M07_F10,K002,Healthy,Random Forest,Healthy,0.2797222222222223,Routine monitoring,False
+N15_M07_F10_K002_10,N15_M07_F10,K002,Healthy,Random Forest,Healthy,0.2797222222222223,Routine monitoring,False
+N15_M07_F10_K002_11,N15_M07_F10,K002,Healthy,Random Forest,Healthy,0.2780555555555556,Routine monitoring,False
+N15_M07_F10_K002_12,N15_M07_F10,K002,Healthy,Random Forest,Healthy,0.31972222222222224,Routine monitoring,False
+N15_M07_F10_K002_13,N15_M07_F10,K002,Healthy,Random Forest,Healthy,0.2780555555555556,Routine monitoring,False
+N15_M07_F10_K002_14,N15_M07_F10,K002,Healthy,Random Forest,Healthy,0.29472222222222233,Routine monitoring,False
+N15_M07_F10_K002_15,N15_M07_F10,K002,Healthy,Random Forest,Healthy,0.31472222222222224,Routine monitoring,False
+N15_M07_F10_K002_16,N15_M07_F10,K002,Healthy,Random Forest,Healthy,0.2780555555555556,Routine monitoring,False
+N15_M07_F10_K002_17,N15_M07_F10,K002,Healthy,Random Forest,Healthy,0.2780555555555556,Routine monitoring,False
+N15_M07_F10_K002_18,N15_M07_F10,K002,Healthy,Random Forest,Healthy,0.31638888888888894,Routine monitoring,False
+N15_M07_F10_K002_19,N15_M07_F10,K002,Healthy,Random Forest,Healthy,0.27861111111111114,Routine monitoring,False
+N15_M07_F10_K002_2,N15_M07_F10,K002,Healthy,Random Forest,Healthy,0.30194444444444446,Routine monitoring,False
+N15_M07_F10_K002_20,N15_M07_F10,K002,Healthy,Random Forest,Healthy,0.2780555555555556,Routine monitoring,False
+N15_M07_F10_K002_3,N15_M07_F10,K002,Healthy,Random Forest,Healthy,0.28194444444444444,Routine monitoring,False
+N15_M07_F10_K002_4,N15_M07_F10,K002,Healthy,Random Forest,Healthy,0.2797222222222223,Routine monitoring,False
+N15_M07_F10_K002_5,N15_M07_F10,K002,Healthy,Random Forest,Healthy,0.28194444444444444,Routine monitoring,False
+N15_M07_F10_K002_6,N15_M07_F10,K002,Healthy,Random Forest,Healthy,0.28194444444444444,Routine monitoring,False
+N15_M07_F10_K002_7,N15_M07_F10,K002,Healthy,Random Forest,Healthy,0.28527777777777785,Routine monitoring,False
+N15_M07_F10_K002_8,N15_M07_F10,K002,Healthy,Random Forest,Healthy,0.28194444444444444,Routine monitoring,False
+N15_M07_F10_K002_9,N15_M07_F10,K002,Healthy,Random Forest,Healthy,0.31972222222222224,Routine monitoring,False
+N09_M07_F10_KA03_1,N09_M07_F10,KA03,Outer race,Random Forest,Healthy,0.4655555555555555,Review signal,True
+N09_M07_F10_KA03_10,N09_M07_F10,KA03,Outer race,Random Forest,Healthy,0.4638888888888889,Review signal,True
+N09_M07_F10_KA03_11,N09_M07_F10,KA03,Outer race,Random Forest,Healthy,0.45944444444444443,Review signal,True
+N09_M07_F10_KA03_12,N09_M07_F10,KA03,Outer race,Random Forest,Healthy,0.4488888888888889,Review signal,True
+N09_M07_F10_KA03_13,N09_M07_F10,KA03,Outer race,Random Forest,Healthy,0.4588888888888889,Review signal,True
+N09_M07_F10_KA03_14,N09_M07_F10,KA03,Outer race,Random Forest,Healthy,0.45277777777777783,Review signal,True
+N09_M07_F10_KA03_15,N09_M07_F10,KA03,Outer race,Random Forest,Healthy,0.45944444444444443,Review signal,True
+N09_M07_F10_KA03_16,N09_M07_F10,KA03,Outer race,Random Forest,Healthy,0.4488888888888889,Review signal,True
+N09_M07_F10_KA03_17,N09_M07_F10,KA03,Outer race,Random Forest,Healthy,0.4538888888888889,Review signal,True
+N09_M07_F10_KA03_18,N09_M07_F10,KA03,Outer race,Random Forest,Healthy,0.4588888888888889,Review signal,True
+N09_M07_F10_KA03_19,N09_M07_F10,KA03,Outer race,Random Forest,Healthy,0.4588888888888889,Review signal,True
+N09_M07_F10_KA03_2,N09_M07_F10,KA03,Outer race,Random Forest,Healthy,0.4622222222222222,Review signal,True
+N09_M07_F10_KA03_20,N09_M07_F10,KA03,Outer race,Random Forest,Healthy,0.4572222222222222,Review signal,True
+N09_M07_F10_KA03_3,N09_M07_F10,KA03,Outer race,Random Forest,Healthy,0.4622222222222222,Review signal,True
+N09_M07_F10_KA03_4,N09_M07_F10,KA03,Outer race,Random Forest,Healthy,0.4555555555555555,Review signal,True
+N09_M07_F10_KA03_5,N09_M07_F10,KA03,Outer race,Random Forest,Healthy,0.46611111111111114,Review signal,True
+N09_M07_F10_KA03_6,N09_M07_F10,KA03,Outer race,Random Forest,Healthy,0.4588888888888889,Review signal,True
+N09_M07_F10_KA03_7,N09_M07_F10,KA03,Outer race,Random Forest,Healthy,0.4555555555555555,Review signal,True
+N09_M07_F10_KA03_8,N09_M07_F10,KA03,Outer race,Random Forest,Healthy,0.4605555555555555,Review signal,True
+N09_M07_F10_KA03_9,N09_M07_F10,KA03,Outer race,Random Forest,Healthy,0.4588888888888889,Review signal,True
+N15_M01_F10_KA03_1,N15_M01_F10,KA03,Outer race,Random Forest,Healthy,0.4555555555555555,Review signal,True
+N15_M01_F10_KA03_10,N15_M01_F10,KA03,Outer race,Random Forest,Healthy,0.4555555555555555,Review signal,True
+N15_M01_F10_KA03_11,N15_M01_F10,KA03,Outer race,Random Forest,Healthy,0.4555555555555555,Review signal,True
+N15_M01_F10_KA03_12,N15_M01_F10,KA03,Outer race,Random Forest,Healthy,0.4555555555555555,Review signal,True
+N15_M01_F10_KA03_13,N15_M01_F10,KA03,Outer race,Random Forest,Healthy,0.4555555555555555,Review signal,True
+N15_M01_F10_KA03_14,N15_M01_F10,KA03,Outer race,Random Forest,Healthy,0.4555555555555555,Review signal,True
+N15_M01_F10_KA03_15,N15_M01_F10,KA03,Outer race,Random Forest,Healthy,0.45944444444444443,Review signal,True
+N15_M01_F10_KA03_16,N15_M01_F10,KA03,Outer race,Random Forest,Healthy,0.45666666666666667,Review signal,True
+N15_M01_F10_KA03_17,N15_M01_F10,KA03,Outer race,Random Forest,Healthy,0.45944444444444443,Review signal,True
+N15_M01_F10_KA03_18,N15_M01_F10,KA03,Outer race,Random Forest,Healthy,0.4555555555555555,Review signal,True
+N15_M01_F10_KA03_19,N15_M01_F10,KA03,Outer race,Random Forest,Healthy,0.4555555555555555,Review signal,True
+N15_M01_F10_KA03_2,N15_M01_F10,KA03,Outer race,Random Forest,Healthy,0.45944444444444443,Review signal,True
+N15_M01_F10_KA03_20,N15_M01_F10,KA03,Outer race,Random Forest,Healthy,0.4555555555555555,Review signal,True
+N15_M01_F10_KA03_3,N15_M01_F10,KA03,Outer race,Random Forest,Healthy,0.4572222222222222,Review signal,True
+N15_M01_F10_KA03_4,N15_M01_F10,KA03,Outer race,Random Forest,Healthy,0.4555555555555555,Review signal,True
+N15_M01_F10_KA03_5,N15_M01_F10,KA03,Outer race,Random Forest,Healthy,0.4555555555555555,Review signal,True
+N15_M01_F10_KA03_6,N15_M01_F10,KA03,Outer race,Random Forest,Healthy,0.4555555555555555,Review signal,True
+N15_M01_F10_KA03_7,N15_M01_F10,KA03,Outer race,Random Forest,Healthy,0.4555555555555555,Review signal,True
+N15_M01_F10_KA03_8,N15_M01_F10,KA03,Outer race,Random Forest,Healthy,0.45944444444444443,Review signal,True
+N15_M01_F10_KA03_9,N15_M01_F10,KA03,Outer race,Random Forest,Healthy,0.4555555555555555,Review signal,True
+N15_M07_F04_KA03_1,N15_M07_F04,KA03,Outer race,Random Forest,Healthy,0.5166666666666666,Review signal,True
+N15_M07_F04_KA03_10,N15_M07_F04,KA03,Outer race,Random Forest,Healthy,0.5733333333333333,Review signal,True
+N15_M07_F04_KA03_11,N15_M07_F04,KA03,Outer race,Random Forest,Healthy,0.5166666666666666,Review signal,True
+N15_M07_F04_KA03_12,N15_M07_F04,KA03,Outer race,Random Forest,Healthy,0.52,Review signal,True
+N15_M07_F04_KA03_13,N15_M07_F04,KA03,Outer race,Random Forest,Healthy,0.6133333333333333,Review signal,True
+N15_M07_F04_KA03_14,N15_M07_F04,KA03,Outer race,Random Forest,Healthy,0.5166666666666666,Review signal,True
+N15_M07_F04_KA03_15,N15_M07_F04,KA03,Outer race,Random Forest,Healthy,0.52,Review signal,True
+N15_M07_F04_KA03_16,N15_M07_F04,KA03,Outer race,Random Forest,Healthy,0.6166666666666667,Review signal,True
+N15_M07_F04_KA03_17,N15_M07_F04,KA03,Outer race,Random Forest,Healthy,0.5233333333333333,Review signal,True
+N15_M07_F04_KA03_18,N15_M07_F04,KA03,Outer race,Random Forest,Healthy,0.52,Review signal,True
+N15_M07_F04_KA03_19,N15_M07_F04,KA03,Outer race,Random Forest,Healthy,0.5166666666666666,Review signal,True
+N15_M07_F04_KA03_2,N15_M07_F04,KA03,Outer race,Random Forest,Healthy,0.62,Review signal,True
+N15_M07_F04_KA03_20,N15_M07_F04,KA03,Outer race,Random Forest,Healthy,0.52,Review signal,True
+N15_M07_F04_KA03_3,N15_M07_F04,KA03,Outer race,Random Forest,Healthy,0.52,Review signal,True
+N15_M07_F04_KA03_4,N15_M07_F04,KA03,Outer race,Random Forest,Healthy,0.5166666666666666,Review signal,True
+N15_M07_F04_KA03_5,N15_M07_F04,KA03,Outer race,Random Forest,Healthy,0.5766666666666667,Review signal,True
+N15_M07_F04_KA03_6,N15_M07_F04,KA03,Outer race,Random Forest,Healthy,0.52,Review signal,True
+N15_M07_F04_KA03_7,N15_M07_F04,KA03,Outer race,Random Forest,Healthy,0.5733333333333333,Review signal,True
+N15_M07_F04_KA03_8,N15_M07_F04,KA03,Outer race,Random Forest,Healthy,0.5166666666666666,Review signal,True
+N15_M07_F04_KA03_9,N15_M07_F04,KA03,Outer race,Random Forest,Healthy,0.5800000000000001,Review signal,True
+N15_M07_F10_KA03_1,N15_M07_F10,KA03,Outer race,Random Forest,Healthy,0.4588888888888889,Review signal,True
+N15_M07_F10_KA03_10,N15_M07_F10,KA03,Outer race,Random Forest,Healthy,0.45999999999999996,Review signal,True
+N15_M07_F10_KA03_11,N15_M07_F10,KA03,Outer race,Random Forest,Healthy,0.4555555555555555,Review signal,True
+N15_M07_F10_KA03_12,N15_M07_F10,KA03,Outer race,Random Forest,Healthy,0.4605555555555555,Review signal,True
+N15_M07_F10_KA03_13,N15_M07_F10,KA03,Outer race,Random Forest,Healthy,0.4588888888888889,Review signal,True
+N15_M07_F10_KA03_14,N15_M07_F10,KA03,Outer race,Random Forest,Healthy,0.4555555555555555,Review signal,True
+N15_M07_F10_KA03_15,N15_M07_F10,KA03,Outer race,Random Forest,Healthy,0.4588888888888889,Review signal,True
+N15_M07_F10_KA03_16,N15_M07_F10,KA03,Outer race,Random Forest,Healthy,0.4622222222222222,Review signal,True
+N15_M07_F10_KA03_17,N15_M07_F10,KA03,Outer race,Random Forest,Healthy,0.4588888888888889,Review signal,True
+N15_M07_F10_KA03_18,N15_M07_F10,KA03,Outer race,Random Forest,Healthy,0.4588888888888889,Review signal,True
+N15_M07_F10_KA03_19,N15_M07_F10,KA03,Outer race,Random Forest,Healthy,0.4588888888888889,Review signal,True
+N15_M07_F10_KA03_2,N15_M07_F10,KA03,Outer race,Random Forest,Healthy,0.4588888888888889,Review signal,True
+N15_M07_F10_KA03_20,N15_M07_F10,KA03,Outer race,Random Forest,Healthy,0.4588888888888889,Review signal,True
+N15_M07_F10_KA03_3,N15_M07_F10,KA03,Outer race,Random Forest,Healthy,0.4555555555555555,Review signal,True
+N15_M07_F10_KA03_4,N15_M07_F10,KA03,Outer race,Random Forest,Healthy,0.4588888888888889,Review signal,True
+N15_M07_F10_KA03_5,N15_M07_F10,KA03,Outer race,Random Forest,Healthy,0.4638888888888889,Review signal,True
+N15_M07_F10_KA03_6,N15_M07_F10,KA03,Outer race,Random Forest,Healthy,0.4605555555555555,Review signal,True
+N15_M07_F10_KA03_7,N15_M07_F10,KA03,Outer race,Random Forest,Healthy,0.4588888888888889,Review signal,True
+N15_M07_F10_KA03_8,N15_M07_F10,KA03,Outer race,Random Forest,Healthy,0.4555555555555555,Review signal,True
+N15_M07_F10_KA03_9,N15_M07_F10,KA03,Outer race,Random Forest,Healthy,0.4588888888888889,Review signal,True
+N09_M07_F10_KI03_1,N09_M07_F10,KI03,Inner race,Random Forest,Healthy,0.4422222222222222,Review signal,True
+N09_M07_F10_KI03_10,N09_M07_F10,KI03,Inner race,Random Forest,Healthy,0.4388888888888889,Review signal,True
+N09_M07_F10_KI03_11,N09_M07_F10,KI03,Inner race,Random Forest,Healthy,0.4455555555555555,Review signal,True
+N09_M07_F10_KI03_12,N09_M07_F10,KI03,Inner race,Random Forest,Healthy,0.4455555555555555,Review signal,True
+N09_M07_F10_KI03_13,N09_M07_F10,KI03,Inner race,Random Forest,Healthy,0.4494444444444444,Review signal,True
+N09_M07_F10_KI03_14,N09_M07_F10,KI03,Inner race,Random Forest,Healthy,0.4388888888888889,Review signal,True
+N09_M07_F10_KI03_15,N09_M07_F10,KI03,Inner race,Random Forest,Healthy,0.4422222222222222,Review signal,True
+N09_M07_F10_KI03_16,N09_M07_F10,KI03,Inner race,Random Forest,Healthy,0.4422222222222222,Review signal,True
+N09_M07_F10_KI03_17,N09_M07_F10,KI03,Inner race,Random Forest,Healthy,0.4388888888888889,Review signal,True
+N09_M07_F10_KI03_18,N09_M07_F10,KI03,Inner race,Random Forest,Healthy,0.4405555555555555,Review signal,True
+N09_M07_F10_KI03_19,N09_M07_F10,KI03,Inner race,Random Forest,Healthy,0.4422222222222222,Review signal,True
+N09_M07_F10_KI03_2,N09_M07_F10,KI03,Inner race,Random Forest,Healthy,0.4455555555555555,Review signal,True
+N09_M07_F10_KI03_20,N09_M07_F10,KI03,Inner race,Random Forest,Healthy,0.4355555555555555,Review signal,True
+N09_M07_F10_KI03_3,N09_M07_F10,KI03,Inner race,Random Forest,Healthy,0.4422222222222222,Review signal,True
+N09_M07_F10_KI03_4,N09_M07_F10,KI03,Inner race,Random Forest,Healthy,0.4488888888888889,Review signal,True
+N09_M07_F10_KI03_5,N09_M07_F10,KI03,Inner race,Random Forest,Healthy,0.4405555555555555,Review signal,True
+N09_M07_F10_KI03_6,N09_M07_F10,KI03,Inner race,Random Forest,Healthy,0.4422222222222222,Review signal,True
+N09_M07_F10_KI03_7,N09_M07_F10,KI03,Inner race,Random Forest,Healthy,0.4455555555555555,Review signal,True
+N09_M07_F10_KI03_8,N09_M07_F10,KI03,Inner race,Random Forest,Healthy,0.4422222222222222,Review signal,True
+N09_M07_F10_KI03_9,N09_M07_F10,KI03,Inner race,Random Forest,Healthy,0.4422222222222222,Review signal,True
+N15_M01_F10_KI03_1,N15_M01_F10,KI03,Inner race,Random Forest,Healthy,0.4588888888888889,Review signal,True
+N15_M01_F10_KI03_10,N15_M01_F10,KI03,Inner race,Random Forest,Healthy,0.4588888888888889,Review signal,True
+N15_M01_F10_KI03_11,N15_M01_F10,KI03,Inner race,Random Forest,Healthy,0.4588888888888889,Review signal,True
+N15_M01_F10_KI03_12,N15_M01_F10,KI03,Inner race,Random Forest,Healthy,0.4588888888888889,Review signal,True
+N15_M01_F10_KI03_13,N15_M01_F10,KI03,Inner race,Random Forest,Healthy,0.4588888888888889,Review signal,True
+N15_M01_F10_KI03_14,N15_M01_F10,KI03,Inner race,Random Forest,Healthy,0.4588888888888889,Review signal,True
+N15_M01_F10_KI03_15,N15_M01_F10,KI03,Inner race,Random Forest,Healthy,0.4605555555555555,Review signal,True
+N15_M01_F10_KI03_16,N15_M01_F10,KI03,Inner race,Random Forest,Healthy,0.4588888888888889,Review signal,True
+N15_M01_F10_KI03_17,N15_M01_F10,KI03,Inner race,Random Forest,Healthy,0.4588888888888889,Review signal,True
+N15_M01_F10_KI03_18,N15_M01_F10,KI03,Inner race,Random Forest,Healthy,0.4588888888888889,Review signal,True
+N15_M01_F10_KI03_19,N15_M01_F10,KI03,Inner race,Random Forest,Healthy,0.4588888888888889,Review signal,True
+N15_M01_F10_KI03_2,N15_M01_F10,KI03,Inner race,Random Forest,Healthy,0.4588888888888889,Review signal,True
+N15_M01_F10_KI03_20,N15_M01_F10,KI03,Inner race,Random Forest,Healthy,0.4555555555555555,Review signal,True
+N15_M01_F10_KI03_3,N15_M01_F10,KI03,Inner race,Random Forest,Healthy,0.4588888888888889,Review signal,True
+N15_M01_F10_KI03_4,N15_M01_F10,KI03,Inner race,Random Forest,Healthy,0.4605555555555555,Review signal,True
+N15_M01_F10_KI03_5,N15_M01_F10,KI03,Inner race,Random Forest,Healthy,0.4588888888888889,Review signal,True
+N15_M01_F10_KI03_6,N15_M01_F10,KI03,Inner race,Random Forest,Healthy,0.4588888888888889,Review signal,True
+N15_M01_F10_KI03_7,N15_M01_F10,KI03,Inner race,Random Forest,Healthy,0.4588888888888889,Review signal,True
+N15_M01_F10_KI03_8,N15_M01_F10,KI03,Inner race,Random Forest,Healthy,0.4555555555555555,Review signal,True
+N15_M01_F10_KI03_9,N15_M01_F10,KI03,Inner race,Random Forest,Healthy,0.4588888888888889,Review signal,True
+N15_M07_F04_KI03_1,N15_M07_F04,KI03,Inner race,Random Forest,Healthy,0.46944444444444444,Review signal,True
+N15_M07_F04_KI03_10,N15_M07_F04,KI03,Inner race,Random Forest,Healthy,0.46944444444444444,Review signal,True
+N15_M07_F04_KI03_11,N15_M07_F04,KI03,Inner race,Random Forest,Healthy,0.46611111111111114,Review signal,True
+N15_M07_F04_KI03_12,N15_M07_F04,KI03,Inner race,Random Forest,Healthy,0.46611111111111114,Review signal,True
+N15_M07_F04_KI03_13,N15_M07_F04,KI03,Inner race,Random Forest,Healthy,0.47277777777777785,Review signal,True
+N15_M07_F04_KI03_14,N15_M07_F04,KI03,Inner race,Random Forest,Healthy,0.46611111111111114,Review signal,True
+N15_M07_F04_KI03_15,N15_M07_F04,KI03,Inner race,Random Forest,Healthy,0.46944444444444444,Review signal,True
+N15_M07_F04_KI03_16,N15_M07_F04,KI03,Inner race,Random Forest,Healthy,0.4688888888888889,Review signal,True
+N15_M07_F04_KI03_17,N15_M07_F04,KI03,Inner race,Random Forest,Healthy,0.4705555555555555,Review signal,True
+N15_M07_F04_KI03_18,N15_M07_F04,KI03,Inner race,Random Forest,Healthy,0.46944444444444444,Review signal,True
+N15_M07_F04_KI03_19,N15_M07_F04,KI03,Inner race,Random Forest,Healthy,0.46944444444444444,Review signal,True
+N15_M07_F04_KI03_2,N15_M07_F04,KI03,Inner race,Random Forest,Healthy,0.46944444444444444,Review signal,True
+N15_M07_F04_KI03_20,N15_M07_F04,KI03,Inner race,Random Forest,Healthy,0.46611111111111114,Review signal,True
+N15_M07_F04_KI03_3,N15_M07_F04,KI03,Inner race,Random Forest,Healthy,0.46944444444444444,Review signal,True
+N15_M07_F04_KI03_4,N15_M07_F04,KI03,Inner race,Random Forest,Healthy,0.4655555555555555,Review signal,True
+N15_M07_F04_KI03_5,N15_M07_F04,KI03,Inner race,Random Forest,Healthy,0.46944444444444444,Review signal,True
+N15_M07_F04_KI03_6,N15_M07_F04,KI03,Inner race,Random Forest,Healthy,0.4672222222222222,Review signal,True
+N15_M07_F04_KI03_7,N15_M07_F04,KI03,Inner race,Random Forest,Healthy,0.4655555555555555,Review signal,True
+N15_M07_F04_KI03_8,N15_M07_F04,KI03,Inner race,Random Forest,Healthy,0.46944444444444444,Review signal,True
+N15_M07_F04_KI03_9,N15_M07_F04,KI03,Inner race,Random Forest,Healthy,0.4655555555555555,Review signal,True
+N15_M07_F10_KI03_1,N15_M07_F10,KI03,Inner race,Random Forest,Healthy,0.4588888888888889,Review signal,True
+N15_M07_F10_KI03_10,N15_M07_F10,KI03,Inner race,Random Forest,Healthy,0.4588888888888889,Review signal,True
+N15_M07_F10_KI03_11,N15_M07_F10,KI03,Inner race,Random Forest,Healthy,0.4588888888888889,Review signal,True
+N15_M07_F10_KI03_12,N15_M07_F10,KI03,Inner race,Random Forest,Healthy,0.4555555555555555,Review signal,True
+N15_M07_F10_KI03_13,N15_M07_F10,KI03,Inner race,Random Forest,Healthy,0.4588888888888889,Review signal,True
+N15_M07_F10_KI03_14,N15_M07_F10,KI03,Inner race,Random Forest,Healthy,0.4588888888888889,Review signal,True
+N15_M07_F10_KI03_15,N15_M07_F10,KI03,Inner race,Random Forest,Healthy,0.4555555555555555,Review signal,True
+N15_M07_F10_KI03_16,N15_M07_F10,KI03,Inner race,Random Forest,Healthy,0.4522222222222222,Review signal,True
+N15_M07_F10_KI03_17,N15_M07_F10,KI03,Inner race,Random Forest,Healthy,0.4588888888888889,Review signal,True
+N15_M07_F10_KI03_18,N15_M07_F10,KI03,Inner race,Random Forest,Healthy,0.4555555555555555,Review signal,True
+N15_M07_F10_KI03_19,N15_M07_F10,KI03,Inner race,Random Forest,Healthy,0.46277777777777784,Review signal,True
+N15_M07_F10_KI03_2,N15_M07_F10,KI03,Inner race,Random Forest,Healthy,0.4605555555555555,Review signal,True
+N15_M07_F10_KI03_20,N15_M07_F10,KI03,Inner race,Random Forest,Healthy,0.4588888888888889,Review signal,True
+N15_M07_F10_KI03_3,N15_M07_F10,KI03,Inner race,Random Forest,Healthy,0.4588888888888889,Review signal,True
+N15_M07_F10_KI03_4,N15_M07_F10,KI03,Inner race,Random Forest,Healthy,0.4555555555555555,Review signal,True
+N15_M07_F10_KI03_5,N15_M07_F10,KI03,Inner race,Random Forest,Healthy,0.4555555555555555,Review signal,True
+N15_M07_F10_KI03_6,N15_M07_F10,KI03,Inner race,Random Forest,Healthy,0.4555555555555555,Review signal,True
+N15_M07_F10_KI03_7,N15_M07_F10,KI03,Inner race,Random Forest,Healthy,0.4555555555555555,Review signal,True
+N15_M07_F10_KI03_8,N15_M07_F10,KI03,Inner race,Random Forest,Healthy,0.4555555555555555,Review signal,True
+N15_M07_F10_KI03_9,N15_M07_F10,KI03,Inner race,Random Forest,Healthy,0.4588888888888889,Review signal,True
+N09_M07_F10_K002_1,N09_M07_F10,K002,Healthy,XGBoost,Healthy,0.007996916770935059,Routine monitoring,False
+N09_M07_F10_K002_10,N09_M07_F10,K002,Healthy,XGBoost,Healthy,0.011345744132995605,Routine monitoring,False
+N09_M07_F10_K002_11,N09_M07_F10,K002,Healthy,XGBoost,Healthy,0.011345744132995605,Routine monitoring,False
+N09_M07_F10_K002_12,N09_M07_F10,K002,Healthy,XGBoost,Healthy,0.010091781616210938,Routine monitoring,False
+N09_M07_F10_K002_13,N09_M07_F10,K002,Healthy,XGBoost,Healthy,0.011345744132995605,Routine monitoring,False
+N09_M07_F10_K002_14,N09_M07_F10,K002,Healthy,XGBoost,Healthy,0.011345744132995605,Routine monitoring,False
+N09_M07_F10_K002_15,N09_M07_F10,K002,Healthy,XGBoost,Healthy,0.011527478694915771,Routine monitoring,False
+N09_M07_F10_K002_16,N09_M07_F10,K002,Healthy,XGBoost,Healthy,0.007996916770935059,Routine monitoring,False
+N09_M07_F10_K002_17,N09_M07_F10,K002,Healthy,XGBoost,Healthy,0.011345744132995605,Routine monitoring,False
+N09_M07_F10_K002_18,N09_M07_F10,K002,Healthy,XGBoost,Healthy,0.007996916770935059,Routine monitoring,False
+N09_M07_F10_K002_19,N09_M07_F10,K002,Healthy,XGBoost,Healthy,0.009932279586791992,Routine monitoring,False
+N09_M07_F10_K002_2,N09_M07_F10,K002,Healthy,XGBoost,Healthy,0.01060187816619873,Routine monitoring,False
+N09_M07_F10_K002_20,N09_M07_F10,K002,Healthy,XGBoost,Healthy,0.011527478694915771,Routine monitoring,False
+N09_M07_F10_K002_3,N09_M07_F10,K002,Healthy,XGBoost,Healthy,0.010771870613098145,Routine monitoring,False
+N09_M07_F10_K002_4,N09_M07_F10,K002,Healthy,XGBoost,Healthy,0.011527478694915771,Routine monitoring,False
+N09_M07_F10_K002_5,N09_M07_F10,K002,Healthy,XGBoost,Healthy,0.011345744132995605,Routine monitoring,False
+N09_M07_F10_K002_6,N09_M07_F10,K002,Healthy,XGBoost,Healthy,0.011527478694915771,Routine monitoring,False
+N09_M07_F10_K002_7,N09_M07_F10,K002,Healthy,XGBoost,Healthy,0.011527478694915771,Routine monitoring,False
+N09_M07_F10_K002_8,N09_M07_F10,K002,Healthy,XGBoost,Healthy,0.011345744132995605,Routine monitoring,False
+N09_M07_F10_K002_9,N09_M07_F10,K002,Healthy,XGBoost,Healthy,0.010771870613098145,Routine monitoring,False
+N15_M01_F10_K002_1,N15_M01_F10,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M01_F10_K002_10,N15_M01_F10,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M01_F10_K002_11,N15_M01_F10,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M01_F10_K002_12,N15_M01_F10,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M01_F10_K002_13,N15_M01_F10,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M01_F10_K002_14,N15_M01_F10,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M01_F10_K002_15,N15_M01_F10,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M01_F10_K002_16,N15_M01_F10,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M01_F10_K002_17,N15_M01_F10,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M01_F10_K002_18,N15_M01_F10,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M01_F10_K002_19,N15_M01_F10,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M01_F10_K002_2,N15_M01_F10,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M01_F10_K002_20,N15_M01_F10,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M01_F10_K002_3,N15_M01_F10,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M01_F10_K002_4,N15_M01_F10,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M01_F10_K002_5,N15_M01_F10,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M01_F10_K002_6,N15_M01_F10,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M01_F10_K002_7,N15_M01_F10,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M01_F10_K002_8,N15_M01_F10,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M01_F10_K002_9,N15_M01_F10,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M07_F04_K002_1,N15_M07_F04,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M07_F04_K002_10,N15_M07_F04,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M07_F04_K002_11,N15_M07_F04,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M07_F04_K002_12,N15_M07_F04,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M07_F04_K002_13,N15_M07_F04,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M07_F04_K002_14,N15_M07_F04,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M07_F04_K002_15,N15_M07_F04,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M07_F04_K002_16,N15_M07_F04,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M07_F04_K002_17,N15_M07_F04,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M07_F04_K002_18,N15_M07_F04,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M07_F04_K002_19,N15_M07_F04,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M07_F04_K002_2,N15_M07_F04,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M07_F04_K002_20,N15_M07_F04,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M07_F04_K002_3,N15_M07_F04,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M07_F04_K002_4,N15_M07_F04,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M07_F04_K002_5,N15_M07_F04,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M07_F04_K002_6,N15_M07_F04,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M07_F04_K002_7,N15_M07_F04,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M07_F04_K002_8,N15_M07_F04,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M07_F04_K002_9,N15_M07_F04,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M07_F10_K002_1,N15_M07_F10,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M07_F10_K002_10,N15_M07_F10,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M07_F10_K002_11,N15_M07_F10,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M07_F10_K002_12,N15_M07_F10,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M07_F10_K002_13,N15_M07_F10,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M07_F10_K002_14,N15_M07_F10,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M07_F10_K002_15,N15_M07_F10,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M07_F10_K002_16,N15_M07_F10,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M07_F10_K002_17,N15_M07_F10,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M07_F10_K002_18,N15_M07_F10,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M07_F10_K002_19,N15_M07_F10,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M07_F10_K002_2,N15_M07_F10,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M07_F10_K002_20,N15_M07_F10,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M07_F10_K002_3,N15_M07_F10,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M07_F10_K002_4,N15_M07_F10,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M07_F10_K002_5,N15_M07_F10,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M07_F10_K002_6,N15_M07_F10,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M07_F10_K002_7,N15_M07_F10,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M07_F10_K002_8,N15_M07_F10,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N15_M07_F10_K002_9,N15_M07_F10,K002,Healthy,XGBoost,Healthy,0.33527398109436035,Routine monitoring,False
+N09_M07_F10_KA03_1,N09_M07_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N09_M07_F10_KA03_10,N09_M07_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N09_M07_F10_KA03_11,N09_M07_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N09_M07_F10_KA03_12,N09_M07_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N09_M07_F10_KA03_13,N09_M07_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N09_M07_F10_KA03_14,N09_M07_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N09_M07_F10_KA03_15,N09_M07_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N09_M07_F10_KA03_16,N09_M07_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N09_M07_F10_KA03_17,N09_M07_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N09_M07_F10_KA03_18,N09_M07_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N09_M07_F10_KA03_19,N09_M07_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N09_M07_F10_KA03_2,N09_M07_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N09_M07_F10_KA03_20,N09_M07_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N09_M07_F10_KA03_3,N09_M07_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N09_M07_F10_KA03_4,N09_M07_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N09_M07_F10_KA03_5,N09_M07_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N09_M07_F10_KA03_6,N09_M07_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N09_M07_F10_KA03_7,N09_M07_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N09_M07_F10_KA03_8,N09_M07_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N09_M07_F10_KA03_9,N09_M07_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M01_F10_KA03_1,N15_M01_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M01_F10_KA03_10,N15_M01_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M01_F10_KA03_11,N15_M01_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M01_F10_KA03_12,N15_M01_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M01_F10_KA03_13,N15_M01_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M01_F10_KA03_14,N15_M01_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M01_F10_KA03_15,N15_M01_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M01_F10_KA03_16,N15_M01_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M01_F10_KA03_17,N15_M01_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M01_F10_KA03_18,N15_M01_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M01_F10_KA03_19,N15_M01_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M01_F10_KA03_2,N15_M01_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M01_F10_KA03_20,N15_M01_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M01_F10_KA03_3,N15_M01_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M01_F10_KA03_4,N15_M01_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M01_F10_KA03_5,N15_M01_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M01_F10_KA03_6,N15_M01_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M01_F10_KA03_7,N15_M01_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M01_F10_KA03_8,N15_M01_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M01_F10_KA03_9,N15_M01_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F04_KA03_1,N15_M07_F04,KA03,Outer race,XGBoost,Outer race,0.9700601696968079,Priority inspection,False
+N15_M07_F04_KA03_10,N15_M07_F04,KA03,Outer race,XGBoost,Outer race,0.9700601696968079,Priority inspection,False
+N15_M07_F04_KA03_11,N15_M07_F04,KA03,Outer race,XGBoost,Outer race,0.9700601696968079,Priority inspection,False
+N15_M07_F04_KA03_12,N15_M07_F04,KA03,Outer race,XGBoost,Outer race,0.9700601696968079,Priority inspection,False
+N15_M07_F04_KA03_13,N15_M07_F04,KA03,Outer race,XGBoost,Outer race,0.9700601696968079,Priority inspection,False
+N15_M07_F04_KA03_14,N15_M07_F04,KA03,Outer race,XGBoost,Outer race,0.9700601696968079,Priority inspection,False
+N15_M07_F04_KA03_15,N15_M07_F04,KA03,Outer race,XGBoost,Outer race,0.9700601696968079,Priority inspection,False
+N15_M07_F04_KA03_16,N15_M07_F04,KA03,Outer race,XGBoost,Outer race,0.9700601696968079,Priority inspection,False
+N15_M07_F04_KA03_17,N15_M07_F04,KA03,Outer race,XGBoost,Outer race,0.9700601696968079,Priority inspection,False
+N15_M07_F04_KA03_18,N15_M07_F04,KA03,Outer race,XGBoost,Outer race,0.9700601696968079,Priority inspection,False
+N15_M07_F04_KA03_19,N15_M07_F04,KA03,Outer race,XGBoost,Outer race,0.9700601696968079,Priority inspection,False
+N15_M07_F04_KA03_2,N15_M07_F04,KA03,Outer race,XGBoost,Outer race,0.9700601696968079,Priority inspection,False
+N15_M07_F04_KA03_20,N15_M07_F04,KA03,Outer race,XGBoost,Outer race,0.9700601696968079,Priority inspection,False
+N15_M07_F04_KA03_3,N15_M07_F04,KA03,Outer race,XGBoost,Outer race,0.9700601696968079,Priority inspection,False
+N15_M07_F04_KA03_4,N15_M07_F04,KA03,Outer race,XGBoost,Outer race,0.9700601696968079,Priority inspection,False
+N15_M07_F04_KA03_5,N15_M07_F04,KA03,Outer race,XGBoost,Outer race,0.9700601696968079,Priority inspection,False
+N15_M07_F04_KA03_6,N15_M07_F04,KA03,Outer race,XGBoost,Outer race,0.9700601696968079,Priority inspection,False
+N15_M07_F04_KA03_7,N15_M07_F04,KA03,Outer race,XGBoost,Outer race,0.9700601696968079,Priority inspection,False
+N15_M07_F04_KA03_8,N15_M07_F04,KA03,Outer race,XGBoost,Outer race,0.9700601696968079,Priority inspection,False
+N15_M07_F04_KA03_9,N15_M07_F04,KA03,Outer race,XGBoost,Outer race,0.9700601696968079,Priority inspection,False
+N15_M07_F10_KA03_1,N15_M07_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F10_KA03_10,N15_M07_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F10_KA03_11,N15_M07_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F10_KA03_12,N15_M07_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F10_KA03_13,N15_M07_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F10_KA03_14,N15_M07_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F10_KA03_15,N15_M07_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F10_KA03_16,N15_M07_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F10_KA03_17,N15_M07_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F10_KA03_18,N15_M07_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F10_KA03_19,N15_M07_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F10_KA03_2,N15_M07_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F10_KA03_20,N15_M07_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F10_KA03_3,N15_M07_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F10_KA03_4,N15_M07_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F10_KA03_5,N15_M07_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F10_KA03_6,N15_M07_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F10_KA03_7,N15_M07_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F10_KA03_8,N15_M07_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F10_KA03_9,N15_M07_F10,KA03,Outer race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N09_M07_F10_KI03_1,N09_M07_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N09_M07_F10_KI03_10,N09_M07_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N09_M07_F10_KI03_11,N09_M07_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N09_M07_F10_KI03_12,N09_M07_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N09_M07_F10_KI03_13,N09_M07_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N09_M07_F10_KI03_14,N09_M07_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N09_M07_F10_KI03_15,N09_M07_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N09_M07_F10_KI03_16,N09_M07_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N09_M07_F10_KI03_17,N09_M07_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N09_M07_F10_KI03_18,N09_M07_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N09_M07_F10_KI03_19,N09_M07_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N09_M07_F10_KI03_2,N09_M07_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N09_M07_F10_KI03_20,N09_M07_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N09_M07_F10_KI03_3,N09_M07_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N09_M07_F10_KI03_4,N09_M07_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N09_M07_F10_KI03_5,N09_M07_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N09_M07_F10_KI03_6,N09_M07_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N09_M07_F10_KI03_7,N09_M07_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N09_M07_F10_KI03_8,N09_M07_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N09_M07_F10_KI03_9,N09_M07_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M01_F10_KI03_1,N15_M01_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M01_F10_KI03_10,N15_M01_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M01_F10_KI03_11,N15_M01_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M01_F10_KI03_12,N15_M01_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M01_F10_KI03_13,N15_M01_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M01_F10_KI03_14,N15_M01_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M01_F10_KI03_15,N15_M01_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M01_F10_KI03_16,N15_M01_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M01_F10_KI03_17,N15_M01_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M01_F10_KI03_18,N15_M01_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M01_F10_KI03_19,N15_M01_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M01_F10_KI03_2,N15_M01_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M01_F10_KI03_20,N15_M01_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M01_F10_KI03_3,N15_M01_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M01_F10_KI03_4,N15_M01_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M01_F10_KI03_5,N15_M01_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M01_F10_KI03_6,N15_M01_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M01_F10_KI03_7,N15_M01_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M01_F10_KI03_8,N15_M01_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M01_F10_KI03_9,N15_M01_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F04_KI03_1,N15_M07_F04,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F04_KI03_10,N15_M07_F04,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F04_KI03_11,N15_M07_F04,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F04_KI03_12,N15_M07_F04,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F04_KI03_13,N15_M07_F04,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F04_KI03_14,N15_M07_F04,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F04_KI03_15,N15_M07_F04,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F04_KI03_16,N15_M07_F04,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F04_KI03_17,N15_M07_F04,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F04_KI03_18,N15_M07_F04,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F04_KI03_19,N15_M07_F04,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F04_KI03_2,N15_M07_F04,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F04_KI03_20,N15_M07_F04,KI03,Inner race,XGBoost,Outer race,0.9659296274185181,Priority inspection,False
+N15_M07_F04_KI03_3,N15_M07_F04,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F04_KI03_4,N15_M07_F04,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F04_KI03_5,N15_M07_F04,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F04_KI03_6,N15_M07_F04,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F04_KI03_7,N15_M07_F04,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F04_KI03_8,N15_M07_F04,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F04_KI03_9,N15_M07_F04,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F10_KI03_1,N15_M07_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F10_KI03_10,N15_M07_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F10_KI03_11,N15_M07_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F10_KI03_12,N15_M07_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F10_KI03_13,N15_M07_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F10_KI03_14,N15_M07_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F10_KI03_15,N15_M07_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F10_KI03_16,N15_M07_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F10_KI03_17,N15_M07_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F10_KI03_18,N15_M07_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F10_KI03_19,N15_M07_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F10_KI03_2,N15_M07_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F10_KI03_20,N15_M07_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F10_KI03_3,N15_M07_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F10_KI03_4,N15_M07_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F10_KI03_5,N15_M07_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F10_KI03_6,N15_M07_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F10_KI03_7,N15_M07_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F10_KI03_8,N15_M07_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False
+N15_M07_F10_KI03_9,N15_M07_F10,KI03,Inner race,XGBoost,Outer race,0.9658978581428528,Priority inspection,False

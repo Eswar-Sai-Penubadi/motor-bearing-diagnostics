@@ -1,0 +1,4 @@
+model,accuracy,macro_F1,fault_recall,missed_faults,healthy_false_alarms
+Random Forest,0.6958333333333333,0.6697195831694002,0.85,24,0
+XGBoost,0.6875,0.6567011072643113,0.83125,27,0
+XGBoost + envelope,0.8875,0.8890020654726537,0.83125,27,0

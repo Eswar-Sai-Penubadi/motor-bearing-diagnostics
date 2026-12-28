@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Motor condition monitor</title>
+<style>
+*{box-sizing:border-box}body{background:#f0f4f6;color:#152e43;margin:0;font:16px/1.5 -apple-system,BlinkMacSystemFont,Arial,sans-serif}main{max-width:1110px;margin:auto;padding:40px 30px}header{display:flex;align-items:center;justify-content:space-between;padding-bottom:15px;border-bottom:1px solid #b9c9d2}small,header{font-weight:700;font-size:11px;letter-spacing:1.6px;text-transform:uppercase;color:#17645c}h1{letter-spacing:-1.5px;line-height:1.16;font-size:clamp(30px,4vw,48px);margin:28px 0 10px}h2{font-size:19px;letter-spacing:-.3px;margin:0 0 15px}p{color:#496275;margin:5px 0 20px}section{background:#fff;border:1px solid #dae4e9;border-radius:15px;padding:22px;margin:15px 0;overflow:auto}.row{display:flex;gap:15px;flex-wrap:wrap}.row>*{flex:1;min-width:155px}label{font-size:13px;font-weight:600}select{display:block;appearance:auto;font:inherit;color:inherit;padding:10px;width:100%;margin-top:6px;border:1px solid #bacbd7;border-radius:8px;background:white}.kpi{background:#10344a;border-radius:12px;padding:17px 20px;color:white}.kpi small{color:#8cddd2;font-size:10px}.kpi b{display:block;font-size:26px;font-weight:600}table{width:100%;font-size:14px;border-collapse:collapse}th,td{text-align:right;padding:11px 8px;border-bottom:1px solid #e0e8ec;white-space:nowrap}th{color:#557080;font-size:12px}th:first-child,td:first-child{text-align:left}td:first-child{font-weight:600}.good{color:#007665}.bad{color:#ac4324}.note{background:#e1f3ed;border-radius:9px;padding:15px 18px;margin:14px 0 2px}footer{font-size:13px;color:#526777}svg{display:block;min-width:610px;width:100%;font-size:14px;font-weight:600;fill:#12354b}a{color:inherit}@media(max-width:600px){main{padding:20px 12px}section{padding:15px}.row{gap:8px}.row>*{min-width:140px}.kpi b{font-size:20px}header{font-size:9px}}
+</style>
+<main><header><span>Electrical engineering &nbsp; / &nbsp; 02   •   Diagnostics</span><span>Offline demo</span></header><h1>Motor condition monitor</h1>
+<p>Compare fault screening and race localization across 240 recordings from three unseen bearings. Each bearing was measured at four operating points.</p>
+<section class="row" id="filters"></section>
+<div id="metrics" class="row"></div>
+<section><h2>Confusion matrix</h2><p>Rows show the recorded condition. Columns show the predicted condition.</p><table id="detail"></table><div id="note" class="note"></div></section>
+<section><h2>Inspection queue</h2><p>Priority uses the underlying model’s uncalibrated damage score. Select a filter to inspect missed faults.</p><table id="list"></table></section>
+<footer>Test rig measurements from <a href="https://mb.uni-paderborn.de/en/kat/research/bearing-datacenter">Paderborn University</a> via <a href="https://doi.org/10.5281/zenodo.15845309">Zenodo</a>. Repeated recordings on one test bearing per class limit generalization. Educational use only.</footer>
+
+</main>
+<script>
+const rows=__DATA__;
+const $=id=>document.getElementById(id);
+function control(id,label,opts){return '<label>'+label+'<select id="'+id+'">'+opts.map(t=>'<option>'+t+'</option>').join('')+'</select></label>'}
+function metrics(pairs){$('metrics').innerHTML=pairs.map(([l,v])=>'<div class="kpi"><small>'+l+'</small><b>'+v+'</b></div>').join('')}
+function table(id,heads,values){$(id).innerHTML='<thead><tr>'+heads.map(h=>'<th>'+h+'</th>').join('')+'</tr></thead><tbody>'+values.map(r=>'<tr>'+r.map(t=>'<td>'+t+'</td>').join('')+'</tr>').join('')+'</tbody>'}
+const names=['Healthy','Inner race','Outer race'];
+$('filters').innerHTML=control('model','Method',['XGBoost + envelope','Random Forest','XGBoost'])+control('point','Operating point',['All points',...new Set(rows.map(x=>x.point))])+control('view','Queue filter',['Missed faults','All errors','All recordings']);
+function draw(){
+ const chosen=rows.filter(x=>x.model===$('model').value&&($('point').value==='All points'||x.point===$('point').value));
+ const n=chosen.length, errors=chosen.filter(x=>x.condition!==x.predicted),faults=chosen.filter(x=>x.condition!=='Healthy'),miss=faults.filter(x=>x.predicted==='Healthy');
+ const rate=(a,b)=>(100*a/b).toFixed(2)+'%';
+ metrics([['Recordings',n],['Class accuracy',rate(n-errors.length,n)],['Fault recall',rate(faults.length-miss.length,faults.length)],['Missed faults',miss.length+' / '+faults.length]]);
+ table('detail',['Actual / predicted',...names],names.map(a=>[a,...names.map(b=>'<strong class="'+(a===b?'good':'bad')+'">'+chosen.filter(r=>r.condition===a&&r.predicted===b).length+'</strong>')]));
+ $('note').textContent=(errors.length-miss.length)+' other classification errors and '+miss.length+' missed faults. The envelope rule can revise the race only after XGBoost has flagged a fault.';
+ const queue=({'Missed faults':miss,'All errors':errors,'All recordings':chosen})[$('view').value];
+ table('list',['Recording','Actual','Predicted','Damage score','Review'],queue.sort((a,b)=>b.fault_score-a.fault_score).map(r=>[r.record,r.condition,r.predicted,rate(r.fault_score,1),r.action]));
+ if(!queue.length)$('list').innerHTML+='<tbody><tr><td colspan="5">No matching records.</td></tr></tbody>';
+}
+
+document.querySelectorAll('select').forEach(el=>el.onchange=draw);draw();
+</script></html>

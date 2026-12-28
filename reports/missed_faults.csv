@@ -1,0 +1,79 @@
+record,point,bearing,condition,model,predicted,fault_score,action,missed_fault
+N09_M07_F10_KA04_1,N09_M07_F10,KA04,Outer race,Random Forest,Healthy,0.5477777777777778,Review signal,True
+N09_M07_F10_KA04_2,N09_M07_F10,KA04,Outer race,Random Forest,Healthy,0.5238888888888891,Review signal,True
+N09_M07_F10_KA04_3,N09_M07_F10,KA04,Outer race,Random Forest,Healthy,0.5408333333333335,Review signal,True
+N09_M07_F10_KA04_4,N09_M07_F10,KA04,Outer race,Random Forest,Healthy,0.6291666666666667,Review signal,True
+N09_M07_F10_KI04_1,N09_M07_F10,KI04,Inner race,Random Forest,Healthy,0.2821666666666667,Routine monitoring,True
+N09_M07_F10_KI04_10,N09_M07_F10,KI04,Inner race,Random Forest,Healthy,0.26216666666666666,Routine monitoring,True
+N09_M07_F10_KI04_11,N09_M07_F10,KI04,Inner race,Random Forest,Healthy,0.2821666666666668,Routine monitoring,True
+N09_M07_F10_KI04_12,N09_M07_F10,KI04,Inner race,Random Forest,Healthy,0.2710555555555556,Routine monitoring,True
+N09_M07_F10_KI04_13,N09_M07_F10,KI04,Inner race,Random Forest,Healthy,0.2955000000000001,Routine monitoring,True
+N09_M07_F10_KI04_14,N09_M07_F10,KI04,Inner race,Random Forest,Healthy,0.2616111111111111,Routine monitoring,True
+N09_M07_F10_KI04_15,N09_M07_F10,KI04,Inner race,Random Forest,Healthy,0.26883333333333337,Routine monitoring,True
+N09_M07_F10_KI04_16,N09_M07_F10,KI04,Inner race,Random Forest,Healthy,0.2638333333333335,Routine monitoring,True
+N09_M07_F10_KI04_17,N09_M07_F10,KI04,Inner race,Random Forest,Healthy,0.25716666666666677,Routine monitoring,True
+N09_M07_F10_KI04_18,N09_M07_F10,KI04,Inner race,Random Forest,Healthy,0.28827777777777785,Routine monitoring,True
+N09_M07_F10_KI04_19,N09_M07_F10,KI04,Inner race,Random Forest,Healthy,0.26716666666666666,Routine monitoring,True
+N09_M07_F10_KI04_2,N09_M07_F10,KI04,Inner race,Random Forest,Healthy,0.26550000000000007,Routine monitoring,True
+N09_M07_F10_KI04_20,N09_M07_F10,KI04,Inner race,Random Forest,Healthy,0.27161111111111114,Routine monitoring,True
+N09_M07_F10_KI04_3,N09_M07_F10,KI04,Inner race,Random Forest,Healthy,0.27661111111111114,Routine monitoring,True
+N09_M07_F10_KI04_4,N09_M07_F10,KI04,Inner race,Random Forest,Healthy,0.26494444444444454,Routine monitoring,True
+N09_M07_F10_KI04_5,N09_M07_F10,KI04,Inner race,Random Forest,Healthy,0.27661111111111114,Routine monitoring,True
+N09_M07_F10_KI04_6,N09_M07_F10,KI04,Inner race,Random Forest,Healthy,0.26716666666666666,Routine monitoring,True
+N09_M07_F10_KI04_7,N09_M07_F10,KI04,Inner race,Random Forest,Healthy,0.26994444444444454,Routine monitoring,True
+N09_M07_F10_KI04_8,N09_M07_F10,KI04,Inner race,Random Forest,Healthy,0.27661111111111114,Routine monitoring,True
+N09_M07_F10_KI04_9,N09_M07_F10,KI04,Inner race,Random Forest,Healthy,0.27327777777777784,Routine monitoring,True
+N09_M07_F10_KA04_1,N09_M07_F10,KA04,Outer race,XGBoost,Healthy,0.40831679105758667,Review signal,True
+N09_M07_F10_KA04_2,N09_M07_F10,KA04,Outer race,XGBoost,Healthy,0.39028775691986084,Review signal,True
+N09_M07_F10_KA04_20,N09_M07_F10,KA04,Outer race,XGBoost,Healthy,0.3848041892051697,Review signal,True
+N09_M07_F10_KA04_3,N09_M07_F10,KA04,Outer race,XGBoost,Healthy,0.15018421411514282,Routine monitoring,True
+N09_M07_F10_KA04_4,N09_M07_F10,KA04,Outer race,XGBoost,Healthy,0.4378483295440674,Review signal,True
+N09_M07_F10_KA04_5,N09_M07_F10,KA04,Outer race,XGBoost,Healthy,0.4398316740989685,Review signal,True
+N09_M07_F10_KA04_6,N09_M07_F10,KA04,Outer race,XGBoost,Healthy,0.43806833028793335,Review signal,True
+N09_M07_F10_KI04_1,N09_M07_F10,KI04,Inner race,XGBoost,Healthy,0.38363969326019287,Review signal,True
+N09_M07_F10_KI04_10,N09_M07_F10,KI04,Inner race,XGBoost,Healthy,0.46264833211898804,Review signal,True
+N09_M07_F10_KI04_11,N09_M07_F10,KI04,Inner race,XGBoost,Healthy,0.46264833211898804,Review signal,True
+N09_M07_F10_KI04_12,N09_M07_F10,KI04,Inner race,XGBoost,Healthy,0.4671417474746704,Review signal,True
+N09_M07_F10_KI04_13,N09_M07_F10,KI04,Inner race,XGBoost,Healthy,0.46264833211898804,Review signal,True
+N09_M07_F10_KI04_14,N09_M07_F10,KI04,Inner race,XGBoost,Healthy,0.4671417474746704,Review signal,True
+N09_M07_F10_KI04_15,N09_M07_F10,KI04,Inner race,XGBoost,Healthy,0.46264833211898804,Review signal,True
+N09_M07_F10_KI04_16,N09_M07_F10,KI04,Inner race,XGBoost,Healthy,0.38649290800094604,Review signal,True
+N09_M07_F10_KI04_17,N09_M07_F10,KI04,Inner race,XGBoost,Healthy,0.38370412588119507,Review signal,True
+N09_M07_F10_KI04_18,N09_M07_F10,KI04,Inner race,XGBoost,Healthy,0.39281129837036133,Review signal,True
+N09_M07_F10_KI04_19,N09_M07_F10,KI04,Inner race,XGBoost,Healthy,0.47669756412506104,Review signal,True
+N09_M07_F10_KI04_2,N09_M07_F10,KI04,Inner race,XGBoost,Healthy,0.39281129837036133,Review signal,True
+N09_M07_F10_KI04_20,N09_M07_F10,KI04,Inner race,XGBoost,Healthy,0.47669756412506104,Review signal,True
+N09_M07_F10_KI04_3,N09_M07_F10,KI04,Inner race,XGBoost,Healthy,0.46264833211898804,Review signal,True
+N09_M07_F10_KI04_4,N09_M07_F10,KI04,Inner race,XGBoost,Healthy,0.38370412588119507,Review signal,True
+N09_M07_F10_KI04_5,N09_M07_F10,KI04,Inner race,XGBoost,Healthy,0.46264833211898804,Review signal,True
+N09_M07_F10_KI04_6,N09_M07_F10,KI04,Inner race,XGBoost,Healthy,0.4721936583518982,Review signal,True
+N09_M07_F10_KI04_7,N09_M07_F10,KI04,Inner race,XGBoost,Healthy,0.38370412588119507,Review signal,True
+N09_M07_F10_KI04_8,N09_M07_F10,KI04,Inner race,XGBoost,Healthy,0.4721936583518982,Review signal,True
+N09_M07_F10_KI04_9,N09_M07_F10,KI04,Inner race,XGBoost,Healthy,0.4721936583518982,Review signal,True
+N09_M07_F10_KA04_1,N09_M07_F10,KA04,Outer race,XGBoost + envelope,Healthy,0.40831679105758667,Review signal,True
+N09_M07_F10_KA04_2,N09_M07_F10,KA04,Outer race,XGBoost + envelope,Healthy,0.39028775691986084,Review signal,True
+N09_M07_F10_KA04_20,N09_M07_F10,KA04,Outer race,XGBoost + envelope,Healthy,0.3848041892051697,Review signal,True
+N09_M07_F10_KA04_3,N09_M07_F10,KA04,Outer race,XGBoost + envelope,Healthy,0.15018421411514282,Routine monitoring,True
+N09_M07_F10_KA04_4,N09_M07_F10,KA04,Outer race,XGBoost + envelope,Healthy,0.4378483295440674,Review signal,True
+N09_M07_F10_KA04_5,N09_M07_F10,KA04,Outer race,XGBoost + envelope,Healthy,0.4398316740989685,Review signal,True
+N09_M07_F10_KA04_6,N09_M07_F10,KA04,Outer race,XGBoost + envelope,Healthy,0.43806833028793335,Review signal,True
+N09_M07_F10_KI04_1,N09_M07_F10,KI04,Inner race,XGBoost + envelope,Healthy,0.38363969326019287,Review signal,True
+N09_M07_F10_KI04_10,N09_M07_F10,KI04,Inner race,XGBoost + envelope,Healthy,0.46264833211898804,Review signal,True
+N09_M07_F10_KI04_11,N09_M07_F10,KI04,Inner race,XGBoost + envelope,Healthy,0.46264833211898804,Review signal,True
+N09_M07_F10_KI04_12,N09_M07_F10,KI04,Inner race,XGBoost + envelope,Healthy,0.4671417474746704,Review signal,True
+N09_M07_F10_KI04_13,N09_M07_F10,KI04,Inner race,XGBoost + envelope,Healthy,0.46264833211898804,Review signal,True
+N09_M07_F10_KI04_14,N09_M07_F10,KI04,Inner race,XGBoost + envelope,Healthy,0.4671417474746704,Review signal,True
+N09_M07_F10_KI04_15,N09_M07_F10,KI04,Inner race,XGBoost + envelope,Healthy,0.46264833211898804,Review signal,True
+N09_M07_F10_KI04_16,N09_M07_F10,KI04,Inner race,XGBoost + envelope,Healthy,0.38649290800094604,Review signal,True
+N09_M07_F10_KI04_17,N09_M07_F10,KI04,Inner race,XGBoost + envelope,Healthy,0.38370412588119507,Review signal,True
+N09_M07_F10_KI04_18,N09_M07_F10,KI04,Inner race,XGBoost + envelope,Healthy,0.39281129837036133,Review signal,True
+N09_M07_F10_KI04_19,N09_M07_F10,KI04,Inner race,XGBoost + envelope,Healthy,0.47669756412506104,Review signal,True
+N09_M07_F10_KI04_2,N09_M07_F10,KI04,Inner race,XGBoost + envelope,Healthy,0.39281129837036133,Review signal,True
+N09_M07_F10_KI04_20,N09_M07_F10,KI04,Inner race,XGBoost + envelope,Healthy,0.47669756412506104,Review signal,True
+N09_M07_F10_KI04_3,N09_M07_F10,KI04,Inner race,XGBoost + envelope,Healthy,0.46264833211898804,Review signal,True
+N09_M07_F10_KI04_4,N09_M07_F10,KI04,Inner race,XGBoost + envelope,Healthy,0.38370412588119507,Review signal,True
+N09_M07_F10_KI04_5,N09_M07_F10,KI04,Inner race,XGBoost + envelope,Healthy,0.46264833211898804,Review signal,True
+N09_M07_F10_KI04_6,N09_M07_F10,KI04,Inner race,XGBoost + envelope,Healthy,0.4721936583518982,Review signal,True
+N09_M07_F10_KI04_7,N09_M07_F10,KI04,Inner race,XGBoost + envelope,Healthy,0.38370412588119507,Review signal,True
+N09_M07_F10_KI04_8,N09_M07_F10,KI04,Inner race,XGBoost + envelope,Healthy,0.4721936583518982,Review signal,True
+N09_M07_F10_KI04_9,N09_M07_F10,KI04,Inner race,XGBoost + envelope,Healthy,0.4721936583518982,Review signal,True

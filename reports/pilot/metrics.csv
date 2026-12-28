@@ -1,0 +1,3 @@
+model,accuracy,macro_F1,fault_recall,missed_faults,healthy_false_alarms
+Random Forest,0.3333333333333333,0.16666666666666666,0.0,160,0
+XGBoost,0.6666666666666666,0.5555555555555555,1.0,0,0

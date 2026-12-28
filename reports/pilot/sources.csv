@@ -1,0 +1,7 @@
+bearing,condition,split,md5
+K001,Healthy,train,af6dc58283d356cd438e7738a2d525b8
+KA01,Outer race,train,5627ec9320199078205db5325c1c2f84
+KI01,Inner race,train,03429a4ab5e3768b7395d1654e55bead
+K002,Healthy,test,88631bc0081a6470846d18189d46381d
+KA03,Outer race,test,0bba6927ac1732d23934a909af4c1fc6
+KI03,Inner race,test,26f0452f00ab698a4e657e27b7a249b3
